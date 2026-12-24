@@ -1,2 +1,2 @@
-# student-management-system
-A web application to manage  student records
+project: student-management-system
+purpose: manage student records
